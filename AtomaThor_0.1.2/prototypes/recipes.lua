@@ -2,7 +2,7 @@ local atomathorRecipe = {
     type = "recipe",
     name = "atomathor",
     category = "advanced-crafting",
-    icon = "__404Mod__/graphics/icons/atomathor.png",
+    icon = "__AtomaThor__/graphics/icons/atomathor.png",
     ingredients =
     {
       {type="item", name="electronic-circuit", amount=67},
@@ -16,7 +16,7 @@ local atomathorRecipe = {
 local advancedCircuitRecipe = {
     type = "recipe",
     name = "sputtering-advanced-circuit",
-    icon = "__404Mod__/graphics/icons/sputtering-advanced-circuit.png",
+    icon = "__AtomaThor__/graphics/icons/sputtering-advanced-circuit.png",
     category = "sputtering",
     subgroup = "intermediate-recipe",
     enabled = false,
@@ -34,7 +34,7 @@ local advancedCircuitRecipe = {
 local processingUnitRecipe = {
     type = "recipe",
     name = "sputtering-processing-unit",
-    icon = "__404Mod__/graphics/icons/sputtering-processing-unit.png",
+    icon = "__AtomaThor__/graphics/icons/sputtering-processing-unit.png",
     category = "sputtering",
     subgroup = "intermediate-recipe",
     enabled = false,

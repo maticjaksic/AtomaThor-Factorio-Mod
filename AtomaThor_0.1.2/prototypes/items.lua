@@ -1,7 +1,7 @@
 local item_sounds = require("__base__.prototypes.item_sounds")
 local item_tints = require("__base__.prototypes.item-tints")
 --[[
-stone_icon = "__404Mod__/graphics/icons/electric-stone-furnace.png"
+stone_icon = "__AtomaThor__/graphics/icons/electric-stone-furnace.png"
 
 data:extend({
   {
@@ -21,7 +21,7 @@ data:extend({
 
 local atomathorItem = util.table.deepcopy(data.raw["item"]["assembling-machine-3"])
 atomathorItem.name = "atomathor"
-atomathorItem.icon = "__404Mod__/graphics/icons/atomathor.png"
+atomathorItem.icon = "__AtomaThor__/graphics/icons/atomathor.png"
 atomathorItem.order = "c[atomathor]"
 atomathorItem.stack_size = 10
 atomathorItem.place_result = "atomathor"

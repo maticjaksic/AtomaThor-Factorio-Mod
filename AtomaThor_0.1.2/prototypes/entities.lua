@@ -33,18 +33,18 @@ atomathorEntity.graphics_set =
             line_length = 1,
             shift = util.by_pixel(0,0),
             scale = 0.5
-          }--[[,
+          },
           {
-            filename = "__base__/graphics/entity/assembling-machine-3/assembling-machine-3-shadow.png",
+            filename = "__AtomaThor__/graphics/entity/atomathor/atomathor_shadow.png",
             priority = "high",
-            width = 260,
-            height = 162,
-            frame_count = 32,
-            line_length = 8,
+            width = 32*8,
+            height = 32*10,
+            frame_count = 1,
+            line_length = 1,
             draw_as_shadow = true,
-            shift = util.by_pixel(28, 4),
+            shift = util.by_pixel(32,0),
             scale = 0.5
-          }]]
+          }
         }
       },
       working_visualisations =

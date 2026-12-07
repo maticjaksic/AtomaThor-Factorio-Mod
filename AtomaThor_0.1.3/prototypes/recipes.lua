@@ -13,6 +13,21 @@ local atomathorRecipe = {
     energy_required = 30
   }
 
+local turbomolecularRecipe = {
+    type = "recipe",
+    name = "turbomolecular-pump",
+    category = "advanced-crafting",
+    icon = "__AtomaThor__/graphics/icons/turbomolecular.png",
+    ingredients =
+    {
+      {type="item", name="electronic-circuit", amount=42},
+      {type="item", name="iron-plate", amount=42}
+    },
+    results = {{type="item", name="turbomolecular", amount=1}},
+    enabled = false,
+    energy_required = 30
+  }
+
 local advancedCircuitRecipe = {
     type = "recipe",
     name = "sputtering-advanced-circuit",
@@ -24,7 +39,7 @@ local advancedCircuitRecipe = {
     ingredients =
     {
       {type = "item", name = "electronic-circuit", amount = 10},
-      {type = "item", name = "copper-cable", amount = 20},
+      {type = "fluid", name = "vacuum", amount = 10},
       {type = "item", name = "copper-plate", amount = 5}
     },
     results = {{type="item", name="advanced-circuit", amount=10}},
@@ -43,15 +58,35 @@ local processingUnitRecipe = {
     {
       {type = "item", name = "electronic-circuit", amount = 10},
       {type = "item", name = "advanced-circuit", amount = 10},
-      {type = "item", name = "copper-cable", amount = 20},
+      {type = "fluid", name = "vacuum", amount = 10},
       {type = "item", name = "copper-plate", amount = 5}
     },
     results = {{type="item", name="processing-unit", amount=5}},
     allow_productivity = true
   }
 
+local vacuumPumpingRecipe = {
+    type = "recipe",
+    name = "vacuum-pumping",
+    category = "vacuum",
+    enabled = false,
+    energy_required = 1,
+    ingredients = {},
+    results =
+    {
+      {type = "fluid", name = "vacuum", amount = 10}
+    },
+    allow_productivity = false,
+    subgroup = "fluid-recipes",
+    order = "c[oil-products]-a[vacuum-pumping]",--Todo
+  }
+
 data:extend({
   atomathorRecipe,
+  turbomolecularRecipe,
+
+  vacuumPumpingRecipe,
+
   advancedCircuitRecipe,
   processingUnitRecipe
 })

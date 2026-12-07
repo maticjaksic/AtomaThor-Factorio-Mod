@@ -27,23 +27,24 @@ atomathorItem.stack_size = 10
 atomathorItem.place_result = "atomathor"
 atomathorItem.weight = 0.25 * tons 
 
-data:extend({
-  atomathorItem
-})
+local turbomolecularItem = util.table.deepcopy(data.raw["item"]["assembling-machine-3"])
+turbomolecularItem.name = "turbomolecular"
+turbomolecularItem.icon = "__AtomaThor__/graphics/icons/turbomolecular.png"
+turbomolecularItem.order = "c[turbomolecular]"
+turbomolecularItem.stack_size = 10
+turbomolecularItem.place_result = "turbomolecular"
+turbomolecularItem.weight = 0.25 * tons 
 
---[[
-  {
-    type = "item",
-    name = "assembling-machine-3",
-    icon = "__base__/graphics/icons/assembling-machine-3.png",
-    subgroup = "production-machine",
-    order = "c[assembling-machine-3]",
-    inventory_move_sound = item_sounds.mechanical_inventory_move,
-    pick_sound = item_sounds.mechanical_inventory_pickup,
-    drop_sound = item_sounds.mechanical_inventory_move,
-    place_result = "assembling-machine-3",
-    stack_size = 50,
-    weight = 40*kg,
-  }
-    
-  ]]
+local vacuumpipeItem = util.table.deepcopy(data.raw["item"]["assembling-machine-3"])
+vacuumpipeItem.name = "vacuumpipe"
+vacuumpipeItem.icon = "__AtomaThor__/graphics/icons/vacuumpipe.png"
+vacuumpipeItem.order = "c[vacuumpipe]"
+vacuumpipeItem.stack_size = 10
+vacuumpipeItem.place_result = "vacuumpipe"
+vacuumpipeItem.weight = 0.25 * tons 
+
+data:extend({
+  atomathorItem,
+  turbomolecularItem,
+  vacuumpipeItem
+})

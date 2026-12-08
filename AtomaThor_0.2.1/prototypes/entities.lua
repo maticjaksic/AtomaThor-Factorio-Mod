@@ -150,7 +150,7 @@ turbomolecularEntity.fluid_boxes =
         production_type = "output",
         pipe_picture = ironpipecoverspictures(),
         pipe_covers = pipecoverspictures(),
-        volume = 100,
+        volume = 2,
         pipe_connections =
         {
           {

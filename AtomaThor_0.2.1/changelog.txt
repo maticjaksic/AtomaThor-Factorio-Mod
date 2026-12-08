@@ -1,3 +1,19 @@
+TODO:
+-vacuum pipe pictures function
+-graphics
+-logarithmic leak function
+
+
+---------------------------------------------------------------------------------------------------
+Version: 0.2.1
+Date: 8. 12. 2026
+  
+  New Prototypes:
+    - Vacuum pipe recipe added
+
+  Fix:
+    - Updated leaking function
+    
 ---------------------------------------------------------------------------------------------------
 Version: 0.2.0
 Date: 8. 12. 2026

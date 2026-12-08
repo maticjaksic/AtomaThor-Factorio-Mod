@@ -28,6 +28,20 @@ local turbomolecularRecipe = {
     energy_required = 30
   }
 
+  local vacuumPipeRecipe = {
+    type = "recipe",
+    name = "vacuum-pipe",
+    category = "advanced-crafting",
+    icon = "__AtomaThor__/graphics/icons/vacuumpipe.png",
+    ingredients =
+    {
+      {type="item", name="iron-plate", amount=5}
+    },
+    results = {{type="item", name="vacuumpipe", amount=1}},
+    enabled = false,
+    energy_required = 1
+  }
+--------------------------------------------------------------------------------------------------------------------------------
 local advancedCircuitRecipe = {
     type = "recipe",
     name = "sputtering-advanced-circuit",
@@ -64,17 +78,17 @@ local processingUnitRecipe = {
     results = {{type="item", name="processing-unit", amount=5}},
     allow_productivity = true
   }
-
+-----------------------------------------------------------------------------------------------------------------------------------
 local vacuumPumpingRecipe = {
     type = "recipe",
     name = "vacuum-pumping",
     category = "vacuum",
     enabled = false,
-    energy_required = 1,
+    energy_required = 0.5,
     ingredients = {},
     results =
     {
-      {type = "fluid", name = "vacuum", amount = 10}
+      {type = "fluid", name = "vacuum", amount = 1}
     },
     allow_productivity = false,
     subgroup = "fluid-recipes",
@@ -84,6 +98,7 @@ local vacuumPumpingRecipe = {
 data:extend({
   atomathorRecipe,
   turbomolecularRecipe,
+  vacuumPipeRecipe,
 
   vacuumPumpingRecipe,
 

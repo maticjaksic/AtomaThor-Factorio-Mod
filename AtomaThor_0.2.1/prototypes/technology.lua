@@ -1,5 +1,6 @@
 table.insert(data.raw.technology["electronics"].effects, {type = "unlock-recipe", recipe = "atomathor"})
+table.insert(data.raw.technology["electronics"].effects, {type = "unlock-recipe", recipe = "vacuum-pipe"})
+table.insert(data.raw.technology["electronics"].effects, {type = "unlock-recipe", recipe = "turbomolecular-pump"})
 table.insert(data.raw.technology["electronics"].effects, {type = "unlock-recipe", recipe = "sputtering-advanced-circuit"})
 table.insert(data.raw.technology["electronics"].effects, {type = "unlock-recipe", recipe = "sputtering-processing-unit"})
 table.insert(data.raw.technology["electronics"].effects, {type = "unlock-recipe", recipe = "vacuum-pumping"})
-table.insert(data.raw.technology["electronics"].effects, {type = "unlock-recipe", recipe = "turbomolecular-pump"})
